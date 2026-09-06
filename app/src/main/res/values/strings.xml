@@ -1,3 +1,21 @@
 <resources>
     <string name="app_name">MAD_Prac_3_T</string>
+    <string name="browse">Browse</string>
+    <string name="web_url">Web URL:</string>
+    <string name="enter_url">Enter URL</string>
+    <string name="https_www_google_com">https://www.google.com</string>
+    <string name="call">Call</string>
+    <string name="phone_no">Phone No:</string>
+    <string name="enter_phone_number">Enter Phone Number</string>
+    <string name="_9999999999">9999999999</string>
+    <string name="call_log">Call Log</string>
+    <string name="call_log1">Open Call Log:</string>
+    <string name="gallery">Gallery</string>
+    <string name="gallery1">Open Gallery:</string>
+    <string name="camera">Camera</string>
+    <string name="camera1">Open Camera:</string>
+    <string name="alarm">Alarm</string>
+    <string name="alarm1">Set Alarm:</string>
+    <string name="login">Login</string>
+    <string name="login1">Go to Login:</string>
 </resources>

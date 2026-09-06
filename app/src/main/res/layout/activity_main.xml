@@ -3,174 +3,165 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
+    android:padding="24dp"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     tools:context=".MainActivity">
 
-    <TextView
-        android:id="@+id/tvWebUrl"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginStart="16dp"
-        android:layout_marginTop="80dp"
-        android:text="Web Url :"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
-
-    <EditText
-        android:id="@+id/etWebUrl"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:ems="10"
-        android:inputType="text"
-        android:text="https://www.google.com"
-        app:layout_constraintStart_toEndOf="@+id/tvWebUrl"
-        app:layout_constraintBaseline_toBaselineOf="@+id/tvWebUrl" />
 
     <Button
         android:id="@+id/btn_Browse"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Browse"
-        app:layout_constraintBottom_toBottomOf="@+id/tvWebUrl"
+        android:layout_marginTop="40dp"
+        android:text="@string/browse"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toEndOf="@+id/etWebUrl"
-        app:layout_constraintTop_toTopOf="@+id/tvWebUrl" />
-
+        app:layout_constraintTop_toTopOf="parent" />
 
     <TextView
-        android:id="@+id/tvPhone"
+        android:id="@+id/textView"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginStart="16dp"
-        android:layout_marginTop="16dp"
-        android:text="Phone No.:"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/btn_Browse" />
+        android:text="@string/web_url"
+        android:textSize="16sp"
+        app:layout_constraintBaseline_toBaselineOf="@+id/btn_Browse"
+        app:layout_constraintStart_toStartOf="parent" />
 
     <EditText
-        android:id="@+id/etPhone"
-        android:layout_width="wrap_content"
+        android:id="@+id/editTextText"
+        android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:ems="10"
-        android:inputType="phone"
-        android:text="9876543210"
-        app:layout_constraintBaseline_toBaselineOf="@+id/tvPhone"
-        app:layout_constraintStart_toEndOf="@+id/tvPhone" />
+        android:inputType="text"
+        android:text="@string/https_www_google_com"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="16dp"
+        android:autofillHints="url"
+        android:hint="@string/enter_url"
+        app:layout_constraintBaseline_toBaselineOf="@+id/btn_Browse"
+        app:layout_constraintEnd_toStartOf="@+id/btn_Browse"
+        app:layout_constraintStart_toEndOf="@+id/textView" />
 
     <Button
         android:id="@+id/btn_Call"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Call"
-        app:layout_constraintTop_toTopOf="@+id/tvPhone"
-        app:layout_constraintBottom_toBottomOf="@+id/tvPhone"
-        app:layout_constraintStart_toEndOf="@+id/etPhone"
-        app:layout_constraintEnd_toEndOf="parent" />
+        android:layout_marginTop="24dp"
+        android:text="@string/call"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btn_Browse" />
 
     <TextView
-        android:id="@+id/tvCallLog"
+        android:id="@+id/textView2"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginStart="16dp"
-        android:layout_marginTop="16dp"
-        android:text="Call Log:"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/btn_Call" />
+        android:text="@string/phone_no"
+        android:textSize="16sp"
+        app:layout_constraintBaseline_toBaselineOf="@+id/btn_Call"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <EditText
+        android:id="@+id/editTextText2"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="text"
+        android:text="@string/_9999999999"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="16dp"
+        android:autofillHints="phone"
+        android:hint="@string/enter_phone_number"
+        app:layout_constraintBaseline_toBaselineOf="@+id/btn_Call"
+        app:layout_constraintEnd_toStartOf="@+id/btn_Call"
+        app:layout_constraintStart_toEndOf="@+id/textView2" />
 
     <Button
-        android:id="@+id/btn_CallLog"
+        android:id="@+id/btn_Calllog"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginEnd="12dp"
-        android:text="Call Log"
-        app:layout_constraintBottom_toBottomOf="@+id/tvCallLog"
+        android:layout_marginTop="20dp"
+        android:text="@string/call_log"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintTop_toTopOf="@+id/tvCallLog"
-        app:layout_constraintVertical_bias="0.448" />
+        app:layout_constraintTop_toBottomOf="@+id/btn_Call" />
 
     <TextView
-        android:id="@+id/tvGallery"
+        android:id="@+id/textView3"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginStart="16dp"
-        android:layout_marginTop="12dp"
-        android:text="Gallery:"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/btn_CallLog" />
+        android:text="@string/call_log1"
+        android:textSize="16sp"
+        app:layout_constraintBaseline_toBaselineOf="@+id/btn_Calllog"
+        app:layout_constraintStart_toStartOf="parent" />
 
     <Button
         android:id="@+id/btn_Gallery"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginEnd="12dp"
-        android:text="Gallery"
-        app:layout_constraintBottom_toBottomOf="@+id/tvGallery"
+        android:layout_marginTop="24dp"
+        android:text="@string/gallery"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintTop_toTopOf="@+id/tvGallery"
-        app:layout_constraintVertical_bias="0.413" />
+        app:layout_constraintTop_toBottomOf="@+id/btn_Calllog" />
 
     <TextView
-        android:id="@+id/tvCamera"
+        android:id="@+id/textView6"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginStart="16dp"
-        android:layout_marginTop="12dp"
-        android:text="Camera:"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/btn_Gallery" />
+        android:text="@string/gallery1"
+        android:textSize="16sp"
+        app:layout_constraintBaseline_toBaselineOf="@+id/btn_Gallery"
+        app:layout_constraintStart_toStartOf="parent" />
 
     <Button
         android:id="@+id/btn_Camera"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginEnd="12dp"
-        android:text="Camera"
-        app:layout_constraintBottom_toBottomOf="@+id/tvCamera"
+        android:layout_marginTop="24dp"
+        android:text="@string/camera"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintTop_toTopOf="@+id/tvCamera"
-        app:layout_constraintVertical_bias="0.413" />
+        app:layout_constraintTop_toBottomOf="@+id/btn_Gallery" />
 
     <TextView
-        android:id="@+id/tvAlarm"
+        android:id="@+id/textView7"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginStart="16dp"
-        android:layout_marginTop="16dp"
-        android:text="Alarm:"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/btn_Camera" />
+        android:text="@string/camera1"
+        android:textSize="16sp"
+        app:layout_constraintBaseline_toBaselineOf="@+id/btn_Camera"
+        app:layout_constraintStart_toStartOf="parent" />
 
     <Button
         android:id="@+id/btn_Alarm"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginEnd="12dp"
-        android:text="Alarm"
-        app:layout_constraintBottom_toBottomOf="@+id/tvAlarm"
+        android:layout_marginTop="24dp"
+        android:text="@string/alarm"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintTop_toTopOf="@+id/tvAlarm"
-        app:layout_constraintVertical_bias="0.379" />
+        app:layout_constraintTop_toBottomOf="@+id/btn_Camera" />
 
     <TextView
-        android:id="@+id/tvLogin"
+        android:id="@+id/textView4"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginStart="16dp"
-        android:layout_marginTop="16dp"
-        android:text="Login:"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/btn_Alarm" />
+        android:text="@string/alarm1"
+        android:textSize="16sp"
+        app:layout_constraintBaseline_toBaselineOf="@+id/btn_Alarm"
+        app:layout_constraintStart_toStartOf="parent" />
 
     <Button
         android:id="@+id/btn_Login"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginEnd="12dp"
-        android:text="Login"
-        app:layout_constraintBottom_toBottomOf="@+id/tvLogin"
+        android:layout_marginTop="24dp"
+        android:text="@string/login"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintTop_toTopOf="@+id/tvLogin"
-        app:layout_constraintVertical_bias="0.551" />
+        app:layout_constraintTop_toBottomOf="@+id/btn_Alarm" />
 
+    <TextView
+        android:id="@+id/textView8"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/login1"
+        android:textSize="16sp"
+        app:layout_constraintBaseline_toBaselineOf="@+id/btn_Login"
+        app:layout_constraintStart_toStartOf="parent" />
 </androidx.constraintlayout.widget.ConstraintLayout>
